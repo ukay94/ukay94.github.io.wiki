@@ -8,4 +8,4 @@
 
 출처: http://crmn.tistory.com/8 [크롬망간이 글 쓰는 공간]
 
-[https://developers.google.com/machine-learning/crash-course/glossary](https://developers.google.com/machine-learning/crash-course/glossary)
+https://developers.google.com/machine-learning/crash-course/glossary
