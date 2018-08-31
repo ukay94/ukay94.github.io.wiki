@@ -8,5 +8,5 @@
 
 출처: http://crmn.tistory.com/8 [크롬망간이 글 쓰는 공간]
 
-구글 머신러닝 용어집
+### 구글 머신러닝 용어집
 https://developers.google.com/machine-learning/crash-course/glossary
